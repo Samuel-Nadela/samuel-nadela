@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Samuel - Computer Security and Forensics student at JOOUST. Projects, skills, and contact.">
+  <title>Samuel | Student Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">Samuel Nadela</a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        Menu
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="section hero">
+      <div class="container">
+        <p class="eyebrow">Computer Security &amp; Forensics Student · JOOUST</p>
+        <h1>Hi, I'm Samuel.</h1>
+        <p class="hero-lead">
+          I'm a student learning web development, programming, networking, and digital security by building practical projects and studying how systems work.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2>About</h2>
+        <p>
+          I am studying Computer Security and Forensics at Jaramogi Oginga Odinga University of Science and Technology (JOOUST). Outside coursework, I spend time building web pages, working with Linux and databases, and experimenting with code to understand how software and networks behave.
+        </p>
+        <p>
+          This site is a straightforward record of what I'm learning and the projects I've worked on so far-no inflated claims, just steady progress.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2>Skills &amp; Areas of Study</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Web &amp; Frontend</h3>
+            <ul>
+              <li>Semantic HTML5 &amp; CSS3</li>
+              <li>JavaScript (DOM &amp; basic interactivity)</li>
+              <li>Responsive layouts</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Backend &amp; Databases</h3>
+            <ul>
+              <li>Python &amp; PHP fundamentals</li>
+              <li>SQL &amp; relational database design</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Systems &amp; Security</h3>
+            <ul>
+              <li>Linux command line basics</li>
+              <li>Computer networking concepts</li>
+              <li>Digital forensics &amp; security fundamentals</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-meta">Group Project · Web &amp; Database</div>
+            <h3>Student Portal</h3>
+            <p>
+              A collaborative student portal concept and web application built with classmates to organize student information, announcements, and academic records cleanly.
+            </p>
+            <ul class="tech-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Database</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" data-repo="student-portal">Source Code</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-meta">Personal Project · Frontend</div>
+            <h3>Personal Portfolio Website</h3>
+            <p>
+              This portfolio site-built from scratch with plain HTML, CSS, and JavaScript to present my background, coursework skills, and student projects in a clean, readable format.
+            </p>
+            <ul class="tech-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" data-repo="portfolio">Portfolio Source</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container narrow">
+        <h2>Contact</h2>
+        <p class="section-intro">
+          Have feedback on a project, a question, or want to collaborate on student work? Send a note below.
+        </p>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required minlength="2" placeholder="Your name">
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required placeholder="you@example.com">
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" required minlength="10" placeholder="Write your message here..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <p class="error-status" id="error" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Samuel · <span id="year"></span></p>
+      <a href="#top">Home</a>
+    </div>
+  </footer>
+</body>
+</html>
