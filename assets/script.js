@@ -57,8 +57,8 @@ themeButton.addEventListener("click", () => {
 
 
 const repoUrls = {
-  "student-portal": "https://github.com/",
-  "portfolio": "https://github.com/"
+  "student-portal": "https://github.com/Samuel-Nadela/ICB3215-group1-course-regtration-portal",
+  "portfolio": "https://github.com/Samuel-Nadela/samuel-nadela"
 };
 
 document.querySelectorAll("[data-repo]").forEach((link) => {
