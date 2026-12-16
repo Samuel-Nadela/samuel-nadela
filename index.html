@@ -3,24 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Samuel - Computer Security and Forensics student at JOOUST. Projects, skills, and contact.">
-  <title>Samuel | Tech Enthusiast</title>
+  <meta name="description" content="Samuel Nadela - Computer Security and Forensics student at JOOUST. Projects, skills, education, and contact.">
+  <title>Samuel Nadela | Computer Security &amp; Web Development</title>
   <link rel="stylesheet" href="./assets/style.css">
   <script src="./assets/script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#top" class="brand">Samuel Nadela</a>
-      <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
-        Menu
-      </button>
+      <a href="#top" class="brand">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+          <polyline points="9 22 9 12 15 12 15 22"></polyline>
+        </svg>
+        <span>Samuel Nadela</span>
+      </a>
       <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </nav>
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" y1="6" x2="20" y2="6"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="18" x2="20" y2="18"></line>
+        </svg>
+      </button>
     </div>
   </header>
 
@@ -30,11 +41,17 @@
         <p class="eyebrow">Computer Security &amp; Forensics Student · JOOUST</p>
         <h1>Hi, I'm Samuel.</h1>
         <p class="hero-lead">
-          I'm a year 2 student at Jaramogi Oginga Odinga University of Science and Technology (JOOUST), Certified Fullstack web developer. Pursuining Bachelor of Science in Computer security and forensics. I enjoy building web applications, exploring Linux, and learning about computer Security and Forensics. 
+          I'm a Year 2 student at Jaramogi Oginga Odinga University of Science and Technology (JOOUST), pursuing a Bachelor of Science in Computer Security and Forensics. I build fullstack web applications, explore Linux and networking, and practice digital security fundamentals.
         </p>
         <div class="hero-actions">
           <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="./assets/Samuel_Nadela_CV.pdf" class="btn btn-secondary" download>Download CV</a>
           <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+        <div class="social-links" aria-label="Social and profile links">
+          <a href="https://github.com/Samuel-Nadela" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span aria-hidden="true">·</span>
+          <a href="https://www.linkedin.com/in/davious-samuel-4359b5367/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         </div>
       </div>
     </section>
@@ -46,7 +63,7 @@
           I am studying Computer Security and Forensics at Jaramogi Oginga Odinga University of Science and Technology (JOOUST). Outside coursework, I spend time building web pages, working with Linux and databases, and experimenting with code to understand how software and networks behave.
         </p>
         <p>
-          This site is a straightforward record of what I'm learning and the projects I've worked on so far-no inflated claims, just steady progress.
+          This site is a straightforward record of what I'm learning and the projects I've worked on so far — steady hands-on progress backed by real code.
         </p>
       </div>
     </section>
@@ -88,9 +105,9 @@
         <div class="projects-grid">
           <article class="project-card">
             <div class="project-meta">Group Project · Web &amp; Database</div>
-            <h3>Student Portal</h3>
+            <h3>Student Course Registration Portal</h3>
             <p>
-              A collaborative student portal concept and web application built with classmates to organize student information, announcements, and academic records cleanly.
+              A collaborative student portal web application built with classmates to organize student registration, announcements, and academic records cleanly.
             </p>
             <ul class="tech-list">
               <li>HTML</li>
@@ -99,7 +116,8 @@
               <li>Database</li>
             </ul>
             <div class="project-links">
-              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" data-repo="student-portal">Source Code</a>
+              <a href="https://samuel-nadela.github.io/ICB3215-group1-course-regtration-portal/html/index.html" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a href="https://github.com/Samuel-Nadela/ICB3215-group1-course-regtration-portal" target="_blank" rel="noopener noreferrer" data-repo="student-portal">Source Code</a>
             </div>
           </article>
 
@@ -107,7 +125,7 @@
             <div class="project-meta">Personal Project · Frontend</div>
             <h3>Personal Portfolio Website</h3>
             <p>
-              This portfolio site-built from scratch with plain HTML, CSS, and JavaScript to present my background, coursework skills, and student projects in a clean, readable format.
+              This portfolio site — built from scratch with plain HTML, CSS, and JavaScript to present my background, coursework skills, and projects in a clean, readable format.
             </p>
             <ul class="tech-list">
               <li>HTML5</li>
@@ -115,14 +133,42 @@
               <li>JavaScript</li>
             </ul>
             <div class="project-links">
-              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" data-repo="portfolio">Portfolio Source</a>
+              <a href="https://github.com/Samuel-Nadela/samuel-nadela" target="_blank" rel="noopener noreferrer" data-repo="portfolio">Portfolio Source</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="section section-alt">
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <h2>Education &amp; Certifications</h2>
+        <div class="edu-grid">
+          <article class="edu-card">
+            <div class="project-meta">Degree · In Progress</div>
+            <h3>B.Sc. in Computer Security and Forensics</h3>
+            <p class="edu-org">Jaramogi Oginga Odinga University of Science and Technology (JOOUST)</p>
+            <p>Pursuing a degree covering web application development, programming, networking, and computer security and forensics fundamentals.</p>
+          </article>
+
+          <article class="edu-card">
+            <div class="project-meta">Course · June 11, 2026</div>
+            <h3>Fundamentals of Designing and Deploying Computer Networks</h3>
+            <p class="edu-org">Internet Society (ISOC)</p>
+            <p>Completed training covering core computer network architecture, design principles, and deployment practices.</p>
+          </article>
+
+          <article class="edu-card">
+            <div class="project-meta">Training · June 11, 2026</div>
+            <h3>Cybersecurity and Emerging Technologies Awareness Training</h3>
+            <p class="edu-org">ICT Authority, Kenya · In collaboration with Salaam Technologies</p>
+            <p>Completed awareness training focused on cybersecurity fundamentals, safe practices, and emerging technology trends.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
       <div class="container narrow">
         <h2>Contact</h2>
         <p class="section-intro">
@@ -151,8 +197,13 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>Samuel · <span id="year"></span></p>
-      <a href="#top">Home</a>
+      <p>Samuel Nadela · <span id="year"></span></p>
+      <div class="footer-links">
+        <a href="https://github.com/Samuel-Nadela" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/davious-samuel-4359b5367/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="./assets/Samuel_Nadela_CV.pdf" download>CV</a>
+        <a href="#top">Home</a>
+      </div>
     </div>
   </footer>
 </body>

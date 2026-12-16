@@ -1,49 +1,76 @@
-﻿# Samuel-Nadela (`davious_mars`) — Cybersecurity & Full-Stack Developer Web Developer(React, flask/Fastapi)
+﻿# Hi, I'm Samuel Nadela 👋
 
-[![GitHub Pages](https://img.shields.io/badge/Live-GitHub%20Pages-181717?style=for-the-badge&logo=github)](https://davious-mars.github.io)
-[![Security Focus](https://img.shields.io/badge/Focus-Cybersecurity%20%26%20Systems-006633?style=for-the-badge)](#)
+I'm a Year 2 student pursuing a **B.Sc. in Computer Security and Forensics** at **Jaramogi Oginga Odinga University of Science and Technology (JOOUST)** in Kenya. I build responsive web applications, explore Linux and computer networking, and practice digital security fundamentals.
 
-Personal portfolio showcasing my work in **offensive & defensive cybersecurity, digital forensics, low-level systems programming, and full-stack web development**[cite: p13n-ltm]. Built as a fast, responsive static site with dark/light theme switching and interactive navigation.
-
-------------------------------------------------------------------------------------------------------------------------------
-
-## 🛠️ Tech Stack & Core Competencies
-
-* **Cybersecurity & Forensics:** Penetration Testing, Network Security Auditing, Packet Analysis, RAM & Disk Forensics (`Burp Suite`, `Nmap`, `Autopsy`, `FTK Imager`, `WireGuard`, `Scapy`, `tcpdump`)
-* **Systems & Networking:** C, Python, POSIX File Descriptors, Raw TCP/UDP Sockets, Linux Kernel Event Streams, Bash/ADB Automation
-* **Backend & APIs:** Python (`Django REST Framework`, `FastAPI`, `Flask`)
-* **Frontend & UI:** HTML5, CSS3, JavaScript, React, Figma
-* **Databases & Infrastructure:** PostgreSQL, MySQL, SQLite, Linux (`Kali`, `KVM`), GitHub Actions
+* 🎓 **Education:** B.Sc. Computer Security & Forensics — JOOUST
+* 📜 **Certifications & Training:**
+  * *Fundamentals of Designing and Deploying Computer Networks* — Internet Society (ISOC)
+  * *Cybersecurity and Emerging Technologies Awareness Training* — ICT Authority, Kenya & Salaam Technologies
+* 🛠️ **Core Stack:** HTML5, CSS3, JavaScript, Python, PHP, SQL, Linux
+* 🔗 **Links:** [GitHub](https://github.com/Samuel-Nadela) · [Portfolio Repository](https://github.com/Samuel-Nadela/samuel-nadela)
 
 ---
 
-## 🚀 Featured Projects
+## About This Repository
 
-### 1. Decimal School (`decimalschool.com`)
-Full-stack web platform and admissions portal built for an online Cambridge & Pearson STEM school, complete with SEO indexing and custom domain deployment.
-* **Stack:** Python, React, Vercel
+This repository hosts the source code for my **personal portfolio website**, built from scratch with semantic HTML5, modern CSS3, and vanilla JavaScript—with zero external frameworks or dependencies.
 
+### Key Features
 
-### 3. Linux Wireless MAC Address Spoofer & Validator
-A lightweight C utility designed for Kali Linux to validate hardware MAC formats and programmatically spoof wireless interface (`wlan0`) addresses during network auditing.
-* **Stack:** C, Linux Networking (`ioctl` / sockets)
-
-### 4. JOOUST Student Course Registration Portal
-Collaborative university course registration web application featuring dynamic dark/light theming, client-side JSON persistence, and automated CI/CD deployment via GitHub Actions.
-* **Stack:** HTML, CSS, JavaScript, GitHub Pages
-
-### 5. `ANDROID-SOCIETY` ADB Automation Toolkit
-Custom Bash and Android Debug Bridge (ADB) CLI toolkit for automating device telemetry, logcat filtering, app launching, and UI gesture simulation.
-* **Stack:** Bash, ADB, Linux CLI
+* **Responsive Design & Mobile Drawer:** Clean layout across mobile, tablet, and desktop screens with an inline-SVG mobile navigation drawer (`Menu` / `Close`).
+* **Light & Dark Themes:** Custom charcoal-and-forest dark mode and clean light mode with system preference detection (`prefers-color-scheme`) and `localStorage` persistence.
+* **Scroll-Spy Navigation:** Automatically highlights the active section in the navbar using `IntersectionObserver`.
+* **Projects & Credentials:** Showcases coursework and group projects (including the [Student Course Registration Portal](https://github.com/Samuel-Nadela/ICB3215-group1-course-regtration-portal)), technical skills, and verified training.
+* **Accessible Form Validation:** Client-side contact form validation with live ARIA status messages.
 
 ---
 
-## 📂 Repository Structure
+## Clone & Run Locally
+
+Follow these steps to clone the project and run it on your machine:
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Samuel-Nadela/samuel-nadela.git
+```
+
+### 2. Navigate into the project directory
+
+```bash
+cd samuel-nadela
+```
+
+### 3. Open in your browser
+
+Since this project uses plain HTML, CSS, and JavaScript, no build tools or package installations are required:
+
+* **Option A:** Double-click `index.html` to open it directly in your browser.
+* **Option B:** Serve it locally using Python:
+
+  ```bash
+  python3 -m http.server 8000
+  ```
+
+  Then visit `http://localhost:8000` in your browser.
+* **Option C:** Open the folder in **VS Code** and launch it with the **Live Server** extension.
+
+---
+
+## Project Structure
 
 ```text
-├── index.html          # Main portfolio entry point
-├── assets/
-│   ├── css/            # Stylesheets & dark/light theme variables
-│   ├── script/             # Theme toggle, navigation & interactive logic
-│   └── images/         # Project screenshots & icons
-└── README.md
+samuel-nadela/
+├── index.html                  # Main portfolio webpage
+├── README.md                   # Profile & repository documentation
+└── assets/
+    ├── style.css               # Theme variables, responsive grid, and styles
+    ├── script.js               # Theme switcher, mobile menu, scroll-spy, and form validation
+    └── Samuel_Nadela_CV.pdf    # Downloadable CV
+```
+
+---
+
+## License
+
+This project is open source and available for learning and personal reference.
