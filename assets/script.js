@@ -4,100 +4,64 @@ if (yearSpan) {
   yearSpan.textContent = String(new Date().getFullYear());
 }
 
-// 2. Mobile menu toggle
-const navToggle = document.getElementById("navToggle");
-const siteNav = document.getElementById("siteNav");
-
-if (navToggle && siteNav) {
-  navToggle.addEventListener("click", () => {
-    const isOpen = siteNav.classList.toggle("open");
-    navToggle.setAttribute("aria-expanded", String(isOpen));
-  });
-
-  siteNav.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
-      siteNav.classList.remove("open");
-      navToggle.setAttribute("aria-expanded", "false");
-    });
-  });
-}
-
-// 3. Theme toggle 
+// 2. Theme toggle with localStorage persistence
 const themeStorageKey = "davious-portfolio-theme";
-const headerInner = document.querySelector(".header-inner");
-
-const sunIcon = `
-  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <circle cx="12" cy="12" r="4"></circle>
-    <path d="M12 2v2"></path>
-    <path d="M12 20v2"></path>
-    <path d="m4.93 4.93 1.41 1.41"></path>
-    <path d="m17.66 17.66 1.41 1.41"></path>
-    <path d="M2 12h2"></path>
-    <path d="M20 12h2"></path>
-    <path d="m6.34 17.66-1.41 1.41"></path>
-    <path d="m19.07 4.93-1.41 1.41"></path>
-  </svg>
-`;
-
-const moonIcon = `
-  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
-  </svg>
-`;
-
-const themeButton = document.createElement("button");
-themeButton.type = "button";
-themeButton.className = "theme-toggle";
-themeButton.id = "themeToggle";
+const themeToggle = document.getElementById("themeToggle");
 
 function applyTheme(theme) {
   const isDark = theme === "dark";
   document.body.classList.toggle("dark-mode", isDark);
-  themeButton.innerHTML = isDark ? sunIcon : moonIcon;
-  themeButton.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
-  themeButton.setAttribute("aria-pressed", String(isDark));
+  if (themeToggle) {
+    themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+    themeToggle.setAttribute("aria-pressed", String(isDark));
+  }
 }
 
 const savedTheme = localStorage.getItem(themeStorageKey);
 const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
 applyTheme(savedTheme || (prefersDark ? "dark" : "light"));
 
-const mobileQuery = window.matchMedia("(max-width: 680px)");
-let headerControls = null;
-
-if (headerInner) {
-  headerControls = document.createElement("div");
-  headerControls.className = "header-controls";
-  headerControls.appendChild(themeButton);
-  if (navToggle) {
-    headerControls.appendChild(navToggle);
-  }
-  headerInner.appendChild(headerControls);
+if (themeToggle) {
+  themeToggle.addEventListener("click", () => {
+    const nextTheme = document.body.classList.contains("dark-mode") ? "light" : "dark";
+    localStorage.setItem(themeStorageKey, nextTheme);
+    applyTheme(nextTheme);
+  });
 }
 
-function syncThemeButtonPlacement(isMobile) {
-  if (!siteNav || !headerControls) return;
+// 3. Mobile menu toggle (with outside click and Escape support)
+const navToggle = document.getElementById("navToggle");
+const siteNav = document.getElementById("siteNav");
 
-  if (isMobile) {
-    if (themeButton.parentElement !== siteNav) {
-      siteNav.appendChild(themeButton);
+function closeNav() {
+  if (!siteNav || !navToggle) return;
+  siteNav.classList.remove("open");
+  navToggle.setAttribute("aria-expanded", "false");
+}
+
+if (navToggle && siteNav) {
+  navToggle.addEventListener("click", (event) => {
+    event.stopPropagation();
+    const isOpen = siteNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", String(isOpen));
+  });
+
+  siteNav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", closeNav);
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!siteNav.contains(event.target) && !navToggle.contains(event.target)) {
+      closeNav();
     }
-  } else if (themeButton.parentElement !== headerControls) {
-    headerControls.prepend(themeButton);
-  }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      closeNav();
+    }
+  });
 }
-
-syncThemeButtonPlacement(mobileQuery.matches);
-mobileQuery.addEventListener("change", (event) => {
-  syncThemeButtonPlacement(event.matches);
-});
-
-themeButton.addEventListener("click", () => {
-  const nextTheme = document.body.classList.contains("dark-mode") ? "light" : "dark";
-  localStorage.setItem(themeStorageKey, nextTheme);
-  applyTheme(nextTheme);
-});
 
 // 4. Active navigation link highlight on scroll
 const navLinks = Array.from(document.querySelectorAll(".site-nav a[href^='#']"));
@@ -174,7 +138,7 @@ if (contactForm && formStatus && errorStatus) {
       return;
     }
 
-    formStatus.textContent = `Thanks, ${senderName}! Your message has been received. I will get back to you soon. `;
+    formStatus.textContent = `Thanks, ${senderName}! Your message has been received. I will get back to you soon.`;
     contactForm.reset();
   });
 }
