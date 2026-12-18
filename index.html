@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Samuel Nadela - Computer Security and Forensics student at JOOUST. Projects, skills, education, and contact.">
+  <meta name="description" content="Samuel Nadela — Computer Security and Forensics student at JOOUST. Projects, skills, education, and contact.">
   <title>Samuel Nadela | Computer Security &amp; Web Development</title>
   <link rel="stylesheet" href="./assets/style.css">
   <script src="./assets/script.js" defer></script>
@@ -12,16 +12,21 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand">
-        <span class="brand-mark" aria-hidden="true">SN</span>
-        <span>Samuel Nadela</span>
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-bracket">[</span>SN<span class="brand-bracket">]</span>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Samuel Nadela</span>
+          <span class="brand-role">security &amp; web</span>
+        </span>
       </a>
 
       <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
+        <a href="#about"><span class="nav-num">01</span>About</a>
+        <a href="#skills"><span class="nav-num">02</span>Skills</a>
+        <a href="#projects"><span class="nav-num">03</span>Projects</a>
+        <a href="#education"><span class="nav-num">04</span>Education</a>
+        <a href="#contact"><span class="nav-num">05</span>Contact</a>
       </nav>
 
       <div class="header-controls">
@@ -47,22 +52,33 @@
   </header>
 
   <main id="top">
+    <!-- HERO / TERMINAL -->
     <section class="hero">
-      <div class="container">
+      <div class="hero-scanline" aria-hidden="true"></div>
+      <div class="container hero-grid">
         <div class="hero-content">
           <p class="eyebrow">
             <span class="status-dot" aria-hidden="true"></span>
-            Computer Security &amp; Forensics · JOOUST
+            <span class="eyebrow-text">COMPUTER SECURITY &amp; FORENSICS</span>
+            <span class="eyebrow-sep">/</span>
+            <span class="eyebrow-text">JOOUST</span>
           </p>
-          <h1>I build responsive web apps and explore Linux, networking, and digital security.</h1>
+
+          <h1>
+            <span class="h1-line">I build responsive web apps</span>
+            <span class="h1-line h1-accent">and trace how systems behave.</span>
+          </h1>
+
           <p class="hero-lead">
             I'm Samuel Nadela, a Year 2 student at Jaramogi Oginga Odinga University of Science and Technology (JOOUST) pursuing a B.Sc. in Computer Security and Forensics — focused on turning coursework into clean, working software.
           </p>
+
           <div class="hero-actions">
             <a href="#projects" class="btn btn-primary">View Projects</a>
             <a href="./assets/Samuel_Nadela_CV.pdf" class="btn btn-secondary" download>Download CV</a>
             <a href="#contact" class="btn btn-ghost">Contact Me</a>
           </div>
+
           <div class="social-links" aria-label="Social and profile links">
             <a href="https://github.com/Samuel-Nadela" target="_blank" rel="noopener noreferrer">
               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -71,7 +87,7 @@
               </svg>
               GitHub
             </a>
-            <a href="https://www.linkedin.com/in/davious-samuel-4359b5367/" target="_blank" rel="noopener noreferrer">
+            <a href="https://www.linkedin.com/in/samuel-nadela" target="_blank" rel="noopener noreferrer">
               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
                 <rect width="4" height="12" x="2" y="9"></rect>
@@ -81,9 +97,29 @@
             </a>
           </div>
         </div>
+
+        <!-- Terminal signature panel -->
+        <aside class="hero-terminal" aria-hidden="true">
+          <div class="terminal-bar">
+            <span class="term-dot red"></span>
+            <span class="term-dot amber"></span>
+            <span class="term-dot green"></span>
+            <span class="terminal-title">samuel@jooust: ~/portfolio</span>
+          </div>
+          <div class="terminal-body">
+            <p><span class="prompt">$</span> whoami</p>
+            <p class="term-out">samuel_nadela</p>
+            <p><span class="prompt">$</span> cat focus.txt</p>
+            <p class="term-out">web · linux · forensics</p>
+            <p><span class="prompt">$</span> status --year</p>
+            <p class="term-out">Y2 · building</p>
+            <p class="term-cursor"><span class="prompt">$</span> <span class="cursor"></span></p>
+          </div>
+        </aside>
       </div>
     </section>
 
+    <!-- ABOUT -->
     <section id="about" class="section">
       <div class="container about-grid">
         <div class="section-heading">
@@ -97,10 +133,17 @@
           <p>
             This site is a straightforward record of what I'm learning and the projects I've worked on so far — steady hands-on progress backed by real code.
           </p>
+          <dl class="about-facts">
+            <div><dt>Programme</dt><dd>B.Sc. Computer Security &amp; Forensics</dd></div>
+            <div><dt>Institution</dt><dd>JOOUST</dd></div>
+            <div><dt>Year</dt><dd>Year 2</dd></div>
+            <div><dt>Focus</dt><dd>Web · Linux · Forensics</dd></div>
+          </dl>
         </div>
       </div>
     </section>
 
+    <!-- SKILLS -->
     <section id="skills" class="section section-alt">
       <div class="container">
         <div class="section-heading">
@@ -108,8 +151,8 @@
           <h2>Skills &amp; Areas of Study</h2>
         </div>
         <div class="card-grid card-grid-4">
-<!-- fornsic card -->
-          <div class="card">
+          <div class="card skill-card">
+            <span class="card-index">S-01</span>
             <div class="card-icon" aria-hidden="true">
               <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
             </div>
@@ -120,8 +163,9 @@
               <li>Hands-on practice with Autopsy, FTK Imager &amp; Hellmat</li>
             </ul>
           </div>
-          <!-- websites -->
-          <div class="card">
+
+          <div class="card skill-card">
+            <span class="card-index">S-02</span>
             <div class="card-icon" aria-hidden="true">
               <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
             </div>
@@ -132,8 +176,9 @@
               <li>Responsive layouts</li>
             </ul>
           </div>
-<!-- database and backend -->
-          <div class="card">
+
+          <div class="card skill-card">
+            <span class="card-index">S-03</span>
             <div class="card-icon" aria-hidden="true">
               <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path></svg>
             </div>
@@ -144,7 +189,8 @@
             </ul>
           </div>
 
-          <div class="card">
+          <div class="card skill-card">
+            <span class="card-index">S-04</span>
             <div class="card-icon" aria-hidden="true">
               <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
             </div>
@@ -159,6 +205,7 @@
       </div>
     </section>
 
+    <!-- PROJECTS -->
     <section id="projects" class="section">
       <div class="container">
         <div class="section-heading">
@@ -168,7 +215,7 @@
         <div class="card-grid card-grid-2">
           <article class="card project-card">
             <div class="card-top">
-              <span class="meta-tag">Personal Project · Fullstack</span>
+              <span class="meta-tag">P-01 · Personal · Fullstack</span>
               <span class="status-badge">In Development</span>
             </div>
             <h3>Shambalink</h3>
@@ -184,9 +231,10 @@
               <a href="https://shambalink.vercel.app" target="_blank" rel="noopener noreferrer" class="link-arrow">Live Preview &rarr;</a>
             </div>
           </article>
+
           <article class="card project-card">
             <div class="card-top">
-              <span class="meta-tag">Group Project · Web &amp; Database</span>
+              <span class="meta-tag">P-02 · Group · Web &amp; DB</span>
             </div>
             <h3>Student Course Registration Portal</h3>
             <p class="card-desc">
@@ -206,7 +254,7 @@
 
           <article class="card project-card">
             <div class="card-top">
-              <span class="meta-tag">Personal Project · Frontend</span>
+              <span class="meta-tag">P-03 · Personal · Frontend</span>
             </div>
             <h3>Personal Portfolio Website</h3>
             <p class="card-desc">
@@ -225,6 +273,7 @@
       </div>
     </section>
 
+    <!-- EDUCATION -->
     <section id="education" class="section section-alt">
       <div class="container">
         <div class="section-heading">
@@ -233,21 +282,21 @@
         </div>
         <div class="card-grid card-grid-3">
           <article class="card edu-card">
-            <span class="meta-tag">Degree · In Progress</span>
+            <span class="meta-tag">E-01 · Degree · In Progress</span>
             <h3>B.Sc. in Computer Security and Forensics</h3>
             <p class="edu-org">Jaramogi Oginga Odinga University of Science and Technology (JOOUST)</p>
             <p class="card-desc">Pursuing a degree covering web application development, programming, networking, and computer security and forensics fundamentals.</p>
           </article>
 
           <article class="card edu-card">
-            <span class="meta-tag">Course · June 11, 2026</span>
+            <span class="meta-tag">E-02 · Course · June 11, 2026</span>
             <h3>Fundamentals of Designing and Deploying Computer Networks</h3>
             <p class="edu-org">Internet Society (ISOC)</p>
             <p class="card-desc">Completed training covering core computer network architecture, design principles, and deployment practices.</p>
           </article>
 
           <article class="card edu-card">
-            <span class="meta-tag">Training · June 11, 2026</span>
+            <span class="meta-tag">E-03 · Training · June 11, 2026</span>
             <h3>Cybersecurity and Emerging Technologies Awareness Training</h3>
             <p class="edu-org">ICT Authority, Kenya · In collaboration with Salaam Technologies</p>
             <p class="card-desc">Completed awareness training focused on cybersecurity fundamentals, safe practices, and emerging technology trends.</p>
@@ -256,6 +305,7 @@
       </div>
     </section>
 
+    <!-- CONTACT -->
     <section id="contact" class="section">
       <div class="container contact-grid">
         <div class="section-heading">
@@ -264,6 +314,10 @@
           <p class="section-intro">
             Have feedback on a project, a question, or want to collaborate on student work? Send a note using the form.
           </p>
+          <div class="contact-meta">
+            <span class="contact-meta-label">response time</span>
+            <span class="contact-meta-value">~ 24-48 hrs</span>
+          </div>
         </div>
 
         <form class="card contact-form" id="contactForm" novalidate>
@@ -291,10 +345,12 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>Samuel Nadela · <span id="year"></span></p>
+      <p class="footer-brand">
+        <span class="brand-bracket">[</span>SN<span class="brand-bracket">]</span> Samuel Nadela · <span id="year"></span>
+      </p>
       <div class="footer-links">
         <a href="https://github.com/Samuel-Nadela" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/davious-samuel-4359b5367/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/samuel-nadela" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="./assets/Samuel_Nadela_CV.pdf" download>CV</a>
         <a href="#top">Back to top &uarr;</a>
       </div>

@@ -1,28 +1,41 @@
 ﻿# Hi, I'm Samuel Nadela 👋
 
-I'm a Year 2 student pursuing a **B.Sc. in Computer Security and Forensics** at **Jaramogi Oginga Odinga University of Science and Technology (JOOUST)** in Kenya. I build responsive web applications, explore Linux and computer networking, and practice digital security fundamentals.
+I'm a Year 2 student pursuing a **B.Sc. in Computer Security and Forensics** at **Jaramogi Oginga Odinga University of Science and Technology (JOOUST)** in Kenya. I build responsive web applications, work with Linux and databases, and practice digital security and forensics fundamentals.
 
-* 🎓 **Education:** B.Sc. Computer Security & Forensics — JOOUST
-* 📜 **Certifications & Training:**
-  * *Fundamentals of Designing and Deploying Computer Networks* — Internet Society (ISOC)
-  * *Cybersecurity and Emerging Technologies Awareness Training* — ICT Authority, Kenya & Salaam Technologies
+**Live site:** https://samuel-nadela.github.io/samuel-nadela/
+
+* 🎓 **Education:** B.Sc. Computer Security & Forensics — JOOUST (in progress)
+* 💼 **Experience:** Freelance Web Developer — building websites for clients from home
+* 🧠 **Training:** Fullstack Web Development — Modcom (completed)
+* 📜 **Certifications:**
+  * *Fundamentals of Designing and Deploying Computer Networks* — Internet Society (ISOC), June 2026
+  * *Cybersecurity and Emerging Technologies Awareness Training* — ICT Authority, Kenya & Salaam Technologies, June 2026
 * 🛠️ **Core Stack:** HTML5, CSS3, JavaScript, Python, PHP, SQL, Linux
-* 🔗 **Links:** [GitHub](https://github.com/Samuel-Nadela) · [Portfolio Repository](https://github.com/Samuel-Nadela/samuel-nadela)
+* 🔗 **Links:** [GitHub](https://github.com/Samuel-Nadela) · [Portfolio Repo](https://github.com/Samuel-Nadela/samuel-nadela)
+
+![Portfolio preview — light mode](./assets/preview-light.png)
 
 ---
 
 ## About This Repository
 
-This repository hosts the source code for my **personal portfolio website**, built from scratch with semantic HTML5, modern CSS3, and vanilla JavaScript—with zero external frameworks or dependencies.
+Source code for my **personal portfolio website**, built from scratch with semantic HTML5, modern CSS3, and vanilla JavaScript — no frameworks or build tools.
 
 ### Key Features
 
-* **Responsive Design & Mobile Drawer:** Clean layout across mobile, tablet, and desktop screens with an inline-SVG mobile navigation drawer (`Menu` / `Close`).
-* **Light & Dark Themes:** Custom charcoal-and-forest dark mode and clean light mode with system preference detection (`prefers-color-scheme`) and `localStorage` persistence.
-* **Scroll-Spy Navigation:** Automatically highlights the active section in the navbar using `IntersectionObserver`.
-* **Projects & Credentials:** Showcases coursework and group projects (including the [Student Course Registration Portal](https://github.com/Samuel-Nadela/ICB3215-group1-course-regtration-portal)), technical skills, and verified training.
-* **Accessible Form Validation:** Client-side contact form validation with live ARIA status messages.
+* **Responsive layout:** Works cleanly across mobile, tablet, and desktop, with an inline-SVG mobile navigation toggle.
+* **Light & dark themes:** Custom dark mode with system preference detection (`prefers-color-scheme`) and `localStorage` persistence.
+* **Scroll-spy navigation:** Highlights the active section in the navbar using `IntersectionObserver`.
+* **Projects & credentials:** Showcases client and coursework projects, including the [Student Course Registration Portal](https://github.com/Samuel-Nadela/ICB3215-group1-course-regtration-portal).
+* **Accessible form validation:** Client-side contact form validation with live ARIA status messages.
 
+---
+
+## Clone & Run Locally
+
+```bash
+git clone https://github.com/Samuel-Nadela/samuel-nadela.git
+cd samuel-nadela
 ---
 
 ## Clone & Run Locally
@@ -73,4 +86,5 @@ samuel-nadela/
 
 ## License
 
-This project is open source and available for learning and personal reference.
+Personal portfolio source — code available for reference and learning.
+Content, biography, and CV © Samuel Nadela. Please do not reuse them as your own.
